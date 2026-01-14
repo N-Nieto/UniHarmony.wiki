@@ -1,6 +1,7 @@
 The following are the references for the project:
 
 ComBat:
+
 - https://github.com/Jfortin1/ComBatHarmonization
 - https://github.com/Warvito/neurocombat_sklearn
 - https://github.com/brentp/combat.py
@@ -16,11 +17,14 @@ ComBat:
 - https://github.com/HarmonizedMRI/Harmonized_fMRI
 
 Deep Learning:
+
 - https://github.com/Mahbaneh/MISPEL
-- https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/registration/HYDRA
 - https://github.com/QingyongSun/DeepHarmony
-- https://github.com/nkdinsdale/VAE_harmonisation
+- https://github.com/nkdinsdale/Unlearning_for_MRI_harmonisation
+- https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/harmonization/An2024_DeepResBat
+
 
 Normative Modeling:
+
 - https://github.com/likeajumprope/Bayesian_normative_models
 - https://github.com/amarquand/PCNtoolkit
