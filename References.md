@@ -28,3 +28,11 @@ Normative Modeling:
 
 - https://github.com/likeajumprope/Bayesian_normative_models
 - https://github.com/amarquand/PCNtoolkit
+
+
+ICA-based:
+https://www.sciencedirect.com/science/article/pii/S1053811926000042?dgcid=raven_sd_via_email
+
+Datasets:
+- ON-Harmony: https://openneuro.org/datasets/ds004712/versions/2.0.1
+- MAREoS dataset: https://www.imardgroup.com/mareos-benchmark/public.html
