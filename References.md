@@ -33,6 +33,7 @@ Normative Modeling:
 ICA-based:
 
 - https://www.sciencedirect.com/science/article/pii/S1053811926000042?dgcid=raven_sd_via_email
+https://github.com/Yuxing-Hao/ICA-DP_Harmonization
 
 OT-Based:
 
