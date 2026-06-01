@@ -15,6 +15,7 @@ ComBat:
 - https://github.com/samuelstjean/harmonization
 - https://github.com/Imaging-AI-for-Health-virtual-lab/harmonizer
 - https://github.com/HarmonizedMRI/Harmonized_fMRI
+- https://github.com/Alxaline/ComScan (https://www.nature.com/articles/s41598-022-16609-1)
 
 Deep Learning:
 
@@ -38,6 +39,10 @@ https://github.com/Yuxing-Hao/ICA-DP_Harmonization
 OT-Based:
 
 - https://github.com/N-Nieto/rBOTDA/blob/main/lib/rBOTDA.py
+
+Interpolation:
+- InterSite Matched Interpolation (ISMI) https://link.springer.com/article/10.1007/s44248-026-00100-7
+- IntraSiteInterpolation (ISI) https://github.com/N-Nieto/IntraSiteInterpolator
 
 Datasets:
 - ON-Harmony: https://openneuro.org/datasets/ds004712/versions/2.0.1
