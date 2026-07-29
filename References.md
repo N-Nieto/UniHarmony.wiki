@@ -52,5 +52,5 @@ Datasets:
 - MAREoS dataset: https://www.imardgroup.com/mareos-benchmark/public.html
 
 Federated Learning:
-- Fed-ComBathttps://gitlab.inria.fr/greguig/fedcombat
+- Fed-ComBat https://gitlab.inria.fr/greguig/fedcombat
 - d-ComBat: https://github.com/andy1764/Distributed-ComBat
