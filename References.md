@@ -22,6 +22,11 @@ Deep Learning:
 - https://github.com/QingyongSun/DeepHarmony
 - https://github.com/nkdinsdale/Unlearning_for_MRI_harmonisation
 - https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/harmonization/An2024_DeepResBat
+- https://github.com/luca2245/DISARM_Harmonization
+- https://github.com/luca2245/DISARMpp_Harmonization
+- https://github.com/RocaVincent/iguane_harmonization
+- https://github.com/lianruizuo/haca3
+- https://github.com/barna-hache/NeuroHarm-kit
 
 IQM-Based:
 
