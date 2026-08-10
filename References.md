@@ -15,6 +15,7 @@ ComBat:
 - https://github.com/Imaging-AI-for-Health-virtual-lab/harmonizer
 - https://github.com/HarmonizedMRI/Harmonized_fMRI
 - https://github.com/Alxaline/ComScan (https://www.nature.com/articles/s41598-022-16609-1)
+- https://github.com/scil-vital/clinical-ComBAT
 
 Deep Learning:
 
